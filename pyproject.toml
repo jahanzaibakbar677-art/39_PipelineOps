@@ -1,0 +1,17 @@
+[project]
+name = "pipelineops"
+version = "1.0.0"
+description = "Lightweight Python workflow orchestration engine using DAG execution"
+requires-python = ">=3.10"
+
+[tool.ruff]
+line-length = 110
+src = ["src", "tests", "workflows"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "workflows"]
+testpaths = ["tests"]
